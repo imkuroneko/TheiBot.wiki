@@ -1,4 +1,4 @@
-### El bot cuenta con 3 archivos de configuración importantes:
+**El bot cuenta con 3 archivos de configuración importantes:**
 - `config.json` la configuración base del bot.
 - `channels.json` canales con el que el bot debe interactuar, ya sea para el envío de mensajes de log entrada/salida (privado), mensajes de bienvenida (público), canal de voz presencial (puro decorativo).
 - `roles.json` estos son todos los roles que el bot podrá gestionar (ya sean roles únicos, stackeables y el que debe otorgar al usuario cuando se una al servidor).
