@@ -1,5 +1,6 @@
-**El bot cuenta con 3 archivos de configuración importantes:**
+**El bot estos archivos de configuración:**
 - `config.json` la configuración base del bot.
+- `twitch.json` la configuración para interactuar con la API de Twitch.
 - `channels.json` canales con el que el bot debe interactuar, ya sea para el envío de mensajes de log entrada/salida (privado), mensajes de bienvenida (público), canal de voz presencial (puro decorativo).
 - `roles.json` estos son todos los roles que el bot podrá gestionar (ya sean roles únicos, stackeables y el que debe otorgar al usuario cuando se una al servidor).
 
@@ -8,11 +9,21 @@
 #### config.json
 ```jsonc
 {
-    "clientId": "", // el ID del bot que utilizarás
-    "token"   : "", // el token del bot
-    "prefix"  : "", // el prefijo para los comandos de admin
-    "guildId" : "", // el id del servidor donde utilizarás el bot
-    "ownerId" : ""  // el id de tu cuenta de discord (para utilizar los comandos de admin)
+    "clientId"  : "", // el ID del bot que utilizarás
+    "token"     : "", // el token del bot
+    "prefix"    : "", // el prefijo para los comandos de admin
+    "guildId"   : "", // el id del servidor donde utilizarás el bot
+    "ownerId"   : "", // el id de tu cuenta de discord (para utilizar los comandos de admin)
+    "timezoneSv : ""  // la zona horaria donde se encuentre tu servidor; ej: 'America/Asuncion' (para el sistema de cronjobs)
+}
+```
+
+#### twitch.json
+```jsonc
+{ // clientId y clientSecret se obtienen desde: https://dev.twitch.tv/console/apps
+    "clientId"     : "", // id de tu proyecto
+    "clientSecret" : "", // token del proyecto
+    "tagAlert"     : "everyone"
 }
 ```
 
